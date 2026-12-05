@@ -1,0 +1,4 @@
+customtkinter
+Flask
+Werkzeug
+PyAutoGUI
