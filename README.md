@@ -4,6 +4,12 @@ I built MacroLink as a personal engineering project to learn how to combine an E
 
 The idea is simple: use physical buttons to open applications, control volume, and run shortcuts on my PC. I can change the button functions through a Python desktop application.
 
+## Project Video
+
+[![Watch the MacroLink V1.1 showcase](images/showcase-preview.jpg)](videos/MacroLink_V1.1_Showcase.mp4)
+
+[Watch the project video (1 min 30 sec)](videos/MacroLink_V1.1_Showcase.mp4)
+
 ## Final Prototype
 
 | Front | Back |
