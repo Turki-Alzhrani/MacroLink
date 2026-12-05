@@ -10,6 +10,12 @@ The idea is simple: use physical buttons to open applications, control volume, a
 |---|---|
 | ![Front](images/final_IMG_5078.jpeg) | ![Back](images/final_IMG_5079.jpeg) |
 
+## Desktop Application
+
+I use the desktop app to assign a shortcut to each button, test it on my PC, and check whether the ESP32 is connected.
+
+![MacroLink V1.1 desktop app showing button assignments and ESP32 connection status](images/desktop-app.png)
+
 ## Features
 
 - Configurable buttons for PC shortcuts.
